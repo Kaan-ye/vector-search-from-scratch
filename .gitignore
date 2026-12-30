@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+data/words_100k.npz
+data/hnsw_cache.pkl

@@ -1,0 +1,912 @@
+{
+ "articles": 96,
+ "results": {
+  "BM25": {
+   "code": {
+    "hit1": 1.0,
+    "hit5": 1.0,
+    "mrr": 1.0,
+    "count": 15
+   },
+   "meaning": {
+    "hit1": 0.1429,
+    "hit5": 0.2381,
+    "mrr": 0.1825,
+    "count": 21
+   },
+   "mixed": {
+    "hit1": 0.5,
+    "hit5": 0.9545,
+    "mrr": 0.7197,
+    "count": 22
+   },
+   "all": {
+    "hit1": 0.5,
+    "hit5": 0.7069,
+    "mrr": 0.5977,
+    "count": 58
+   }
+  },
+  "Vector": {
+   "code": {
+    "hit1": 0.2,
+    "hit5": 0.3333,
+    "mrr": 0.2541,
+    "count": 15
+   },
+   "meaning": {
+    "hit1": 0.5238,
+    "hit5": 0.6667,
+    "mrr": 0.618,
+    "count": 21
+   },
+   "mixed": {
+    "hit1": 0.7273,
+    "hit5": 0.9091,
+    "mrr": 0.7982,
+    "count": 22
+   },
+   "all": {
+    "hit1": 0.5172,
+    "hit5": 0.6724,
+    "mrr": 0.5922,
+    "count": 58
+   }
+  },
+  "Hybrid (RRF)": {
+   "code": {
+    "hit1": 1.0,
+    "hit5": 1.0,
+    "mrr": 1.0,
+    "count": 15
+   },
+   "meaning": {
+    "hit1": 0.2857,
+    "hit5": 0.5714,
+    "mrr": 0.4166,
+    "count": 21
+   },
+   "mixed": {
+    "hit1": 0.7273,
+    "hit5": 1.0,
+    "mrr": 0.8561,
+    "count": 22
+   },
+   "all": {
+    "hit1": 0.6379,
+    "hit5": 0.8448,
+    "mrr": 0.7342,
+    "count": 58
+   }
+  },
+  "Hybrid (weighted)": {
+   "code": {
+    "hit1": 1.0,
+    "hit5": 1.0,
+    "mrr": 1.0,
+    "count": 15
+   },
+   "meaning": {
+    "hit1": 0.2857,
+    "hit5": 0.5238,
+    "mrr": 0.4203,
+    "count": 21
+   },
+   "mixed": {
+    "hit1": 0.8636,
+    "hit5": 1.0,
+    "mrr": 0.9318,
+    "count": 22
+   },
+   "all": {
+    "hit1": 0.6897,
+    "hit5": 0.8276,
+    "mrr": 0.7642,
+    "count": 58
+   }
+  },
+  "Hybrid (RRF) + rerank": {
+   "code": {
+    "hit1": 1.0,
+    "hit5": 1.0,
+    "mrr": 1.0,
+    "count": 15
+   },
+   "meaning": {
+    "hit1": 0.4286,
+    "hit5": 0.6667,
+    "mrr": 0.5515,
+    "count": 21
+   },
+   "mixed": {
+    "hit1": 0.7273,
+    "hit5": 1.0,
+    "mrr": 0.8485,
+    "count": 22
+   },
+   "all": {
+    "hit1": 0.6897,
+    "hit5": 0.8793,
+    "mrr": 0.7801,
+    "count": 58
+   }
+  }
+ },
+ "alphas": [
+  {
+   "alpha": 0.0,
+   "code": 1.0,
+   "meaning": 0.1885,
+   "mixed": 0.7197,
+   "all": 0.5999
+  },
+  {
+   "alpha": 0.1,
+   "code": 1.0,
+   "meaning": 0.3559,
+   "mixed": 0.7614,
+   "all": 0.6763
+  },
+  {
+   "alpha": 0.2,
+   "code": 1.0,
+   "meaning": 0.3797,
+   "mixed": 0.7955,
+   "all": 0.6978
+  },
+  {
+   "alpha": 0.3,
+   "code": 1.0,
+   "meaning": 0.3797,
+   "mixed": 0.8182,
+   "all": 0.7065
+  },
+  {
+   "alpha": 0.4,
+   "code": 1.0,
+   "meaning": 0.385,
+   "mixed": 0.9091,
+   "all": 0.7429
+  },
+  {
+   "alpha": 0.5,
+   "code": 1.0,
+   "meaning": 0.4203,
+   "mixed": 0.9318,
+   "all": 0.7642
+  },
+  {
+   "alpha": 0.6,
+   "code": 1.0,
+   "meaning": 0.4403,
+   "mixed": 0.9318,
+   "all": 0.7715
+  },
+  {
+   "alpha": 0.7,
+   "code": 0.9667,
+   "meaning": 0.5395,
+   "mixed": 0.8864,
+   "all": 0.7816
+  },
+  {
+   "alpha": 0.8,
+   "code": 0.9667,
+   "meaning": 0.6087,
+   "mixed": 0.8561,
+   "all": 0.7951
+  },
+  {
+   "alpha": 0.9,
+   "code": 0.9,
+   "meaning": 0.6174,
+   "mixed": 0.8061,
+   "all": 0.762
+  },
+  {
+   "alpha": 1.0,
+   "code": 0.2837,
+   "meaning": 0.618,
+   "mixed": 0.7982,
+   "all": 0.5999
+  }
+ ],
+ "queries": [
+  {
+   "type": "code",
+   "query": "E-214",
+   "relevant": "laptop-03",
+   "ranks": {
+    "BM25": 1,
+    "Vector": null,
+    "Hybrid (RRF)": 1,
+    "Hybrid (weighted)": 1,
+    "Hybrid (RRF) + rerank": 1
+   }
+  },
+  {
+   "type": "code",
+   "query": "E-309",
+   "relevant": "laptop-09",
+   "ranks": {
+    "BM25": 1,
+    "Vector": null,
+    "Hybrid (RRF)": 1,
+    "Hybrid (weighted)": 1,
+    "Hybrid (RRF) + rerank": 1
+   }
+  },
+  {
+   "type": "code",
+   "query": "P-77",
+   "relevant": "phone-05",
+   "ranks": {
+    "BM25": 1,
+    "Vector": null,
+    "Hybrid (RRF)": 1,
+    "Hybrid (weighted)": 1,
+    "Hybrid (RRF) + rerank": 1
+   }
+  },
+  {
+   "type": "code",
+   "query": "TN-45",
+   "relevant": "printer-02",
+   "ranks": {
+    "BM25": 1,
+    "Vector": 1,
+    "Hybrid (RRF)": 1,
+    "Hybrid (weighted)": 1,
+    "Hybrid (RRF) + rerank": 1
+   }
+  },
+  {
+   "type": "code",
+   "query": "E-52",
+   "relevant": "printer-03",
+   "ranks": {
+    "BM25": 1,
+    "Vector": null,
+    "Hybrid (RRF)": 1,
+    "Hybrid (weighted)": 1,
+    "Hybrid (RRF) + rerank": 1
+   }
+  },
+  {
+   "type": "code",
+   "query": "E-61",
+   "relevant": "printer-12",
+   "ranks": {
+    "BM25": 1,
+    "Vector": null,
+    "Hybrid (RRF)": 1,
+    "Hybrid (weighted)": 1,
+    "Hybrid (RRF) + rerank": 1
+   }
+  },
+  {
+   "type": "code",
+   "query": "N-404",
+   "relevant": "router-06",
+   "ranks": {
+    "BM25": 1,
+    "Vector": null,
+    "Hybrid (RRF)": 1,
+    "Hybrid (weighted)": 1,
+    "Hybrid (RRF) + rerank": 1
+   }
+  },
+  {
+   "type": "code",
+   "query": "C-18",
+   "relevant": "camera-03",
+   "ranks": {
+    "BM25": 1,
+    "Vector": null,
+    "Hybrid (RRF)": 1,
+    "Hybrid (weighted)": 1,
+    "Hybrid (RRF) + rerank": 1
+   }
+  },
+  {
+   "type": "code",
+   "query": "BT-31",
+   "relevant": "camera-07",
+   "ranks": {
+    "BM25": 1,
+    "Vector": 1,
+    "Hybrid (RRF)": 1,
+    "Hybrid (weighted)": 1,
+    "Hybrid (RRF) + rerank": 1
+   }
+  },
+  {
+   "type": "code",
+   "query": "H-03",
+   "relevant": "headphones-07",
+   "ranks": {
+    "BM25": 1,
+    "Vector": null,
+    "Hybrid (RRF)": 1,
+    "Hybrid (weighted)": 1,
+    "Hybrid (RRF) + rerank": 1
+   }
+  },
+  {
+   "type": "code",
+   "query": "CS-10",
+   "relevant": "headphones-11",
+   "ranks": {
+    "BM25": 1,
+    "Vector": 1,
+    "Hybrid (RRF)": 1,
+    "Hybrid (weighted)": 1,
+    "Hybrid (RRF) + rerank": 1
+   }
+  },
+  {
+   "type": "code",
+   "query": "TR-5",
+   "relevant": "headphones-12",
+   "ranks": {
+    "BM25": 1,
+    "Vector": 5,
+    "Hybrid (RRF)": 1,
+    "Hybrid (weighted)": 1,
+    "Hybrid (RRF) + rerank": 1
+   }
+  },
+  {
+   "type": "code",
+   "query": "S-24",
+   "relevant": "account-08",
+   "ranks": {
+    "BM25": 1,
+    "Vector": null,
+    "Hybrid (RRF)": 1,
+    "Hybrid (weighted)": 1,
+    "Hybrid (RRF) + rerank": 1
+   }
+  },
+  {
+   "type": "code",
+   "query": "BT-77",
+   "relevant": "laptop-02",
+   "ranks": {
+    "BM25": 1,
+    "Vector": 9,
+    "Hybrid (RRF)": 1,
+    "Hybrid (weighted)": 1,
+    "Hybrid (RRF) + rerank": 1
+   }
+  },
+  {
+   "type": "code",
+   "query": "DCIM folder",
+   "relevant": "camera-10",
+   "ranks": {
+    "BM25": 1,
+    "Vector": 2,
+    "Hybrid (RRF)": 1,
+    "Hybrid (weighted)": 1,
+    "Hybrid (RRF) + rerank": 1
+   }
+  },
+  {
+   "type": "meaning",
+   "query": "my notebook is dead and nothing happens when I press the button",
+   "relevant": "laptop-01",
+   "ranks": {
+    "BM25": null,
+    "Vector": null,
+    "Hybrid (RRF)": null,
+    "Hybrid (weighted)": null,
+    "Hybrid (RRF) + rerank": null
+   }
+  },
+  {
+   "type": "meaning",
+   "query": "computer is noisy and overheating",
+   "relevant": "laptop-06",
+   "ranks": {
+    "BM25": null,
+    "Vector": 10,
+    "Hybrid (RRF)": null,
+    "Hybrid (weighted)": null,
+    "Hybrid (RRF) + rerank": 8
+   }
+  },
+  {
+   "type": "meaning",
+   "query": "spilled something and my keys are gluey",
+   "relevant": "laptop-05",
+   "ranks": {
+    "BM25": 2,
+    "Vector": 1,
+    "Hybrid (RRF)": 1,
+    "Hybrid (weighted)": 1,
+    "Hybrid (RRF) + rerank": 1
+   }
+  },
+  {
+   "type": "meaning",
+   "query": "rescue lost documents from a broken disk",
+   "relevant": "laptop-11",
+   "ranks": {
+    "BM25": null,
+    "Vector": 1,
+    "Hybrid (RRF)": 7,
+    "Hybrid (weighted)": 7,
+    "Hybrid (RRF) + rerank": 4
+   }
+  },
+  {
+   "type": "meaning",
+   "query": "my mobile fell into the sink",
+   "relevant": "phone-02",
+   "ranks": {
+    "BM25": null,
+    "Vector": 2,
+    "Hybrid (RRF)": 2,
+    "Hybrid (weighted)": 2,
+    "Hybrid (RRF) + rerank": 1
+   }
+  },
+  {
+   "type": "meaning",
+   "query": "people on the line say I am silent",
+   "relevant": "phone-09",
+   "ranks": {
+    "BM25": null,
+    "Vector": 8,
+    "Hybrid (RRF)": 9,
+    "Hybrid (weighted)": 9,
+    "Hybrid (RRF) + rerank": 7
+   }
+  },
+  {
+   "type": "meaning",
+   "query": "a thief took my mobile",
+   "relevant": "phone-12",
+   "ranks": {
+    "BM25": null,
+    "Vector": 1,
+    "Hybrid (RRF)": 1,
+    "Hybrid (weighted)": 1,
+    "Hybrid (RRF) + rerank": 2
+   }
+  },
+  {
+   "type": "meaning",
+   "query": "do not disturb while sleeping",
+   "relevant": "phone-11",
+   "ranks": {
+    "BM25": null,
+    "Vector": 9,
+    "Hybrid (RRF)": null,
+    "Hybrid (weighted)": null,
+    "Hybrid (RRF) + rerank": 9
+   }
+  },
+  {
+   "type": "meaning",
+   "query": "wifi is weak in the bedroom upstairs",
+   "relevant": "router-02",
+   "ranks": {
+    "BM25": null,
+    "Vector": 1,
+    "Hybrid (RRF)": 3,
+    "Hybrid (weighted)": 3,
+    "Hybrid (RRF) + rerank": 2
+   }
+  },
+  {
+   "type": "meaning",
+   "query": "let friends use the internet safely",
+   "relevant": "router-08",
+   "ranks": {
+    "BM25": null,
+    "Vector": 1,
+    "Hybrid (RRF)": 5,
+    "Hybrid (weighted)": 3,
+    "Hybrid (RRF) + rerank": 3
+   }
+  },
+  {
+   "type": "meaning",
+   "query": "stop kids from seeing adult content",
+   "relevant": "router-07",
+   "ranks": {
+    "BM25": null,
+    "Vector": 1,
+    "Hybrid (RRF)": 3,
+    "Hybrid (weighted)": 3,
+    "Hybrid (RRF) + rerank": 1
+   }
+  },
+  {
+   "type": "meaning",
+   "query": "photos look black and underexposed",
+   "relevant": "camera-02",
+   "ranks": {
+    "BM25": null,
+    "Vector": null,
+    "Hybrid (RRF)": null,
+    "Hybrid (weighted)": null,
+    "Hybrid (RRF) + rerank": null
+   }
+  },
+  {
+   "type": "meaning",
+   "query": "running kids are always out of focus",
+   "relevant": "camera-05",
+   "ranks": {
+    "BM25": 1,
+    "Vector": 1,
+    "Hybrid (RRF)": 1,
+    "Hybrid (weighted)": 1,
+    "Hybrid (RRF) + rerank": 1
+   }
+  },
+  {
+   "type": "meaning",
+   "query": "foam cushions are torn",
+   "relevant": "headphones-05",
+   "ranks": {
+    "BM25": null,
+    "Vector": 2,
+    "Hybrid (RRF)": 2,
+    "Hybrid (weighted)": 2,
+    "Hybrid (RRF) + rerank": 1
+   }
+  },
+  {
+   "type": "meaning",
+   "query": "music keeps stopping when I go for a walk",
+   "relevant": "headphones-06",
+   "ranks": {
+    "BM25": null,
+    "Vector": 7,
+    "Hybrid (RRF)": 7,
+    "Hybrid (weighted)": 7,
+    "Hybrid (RRF) + rerank": 3
+   }
+  },
+  {
+   "type": "meaning",
+   "query": "how long until the refund",
+   "relevant": "order-04",
+   "ranks": {
+    "BM25": null,
+    "Vector": 1,
+    "Hybrid (RRF)": 5,
+    "Hybrid (weighted)": 7,
+    "Hybrid (RRF) + rerank": 1
+   }
+  },
+  {
+   "type": "meaning",
+   "query": "package has not come yet, track shipment",
+   "relevant": "order-01",
+   "ranks": {
+    "BM25": null,
+    "Vector": 6,
+    "Hybrid (RRF)": 7,
+    "Hybrid (weighted)": 7,
+    "Hybrid (RRF) + rerank": 7
+   }
+  },
+  {
+   "type": "meaning",
+   "query": "goods were broken when they were delivered",
+   "relevant": "order-06",
+   "ranks": {
+    "BM25": null,
+    "Vector": 3,
+    "Hybrid (RRF)": 7,
+    "Hybrid (weighted)": 7,
+    "Hybrid (RRF) + rerank": 7
+   }
+  },
+  {
+   "type": "meaning",
+   "query": "phishing message pretending to be the company",
+   "relevant": "account-09",
+   "ranks": {
+    "BM25": 3,
+    "Vector": 1,
+    "Hybrid (RRF)": 1,
+    "Hybrid (weighted)": 1,
+    "Hybrid (RRF) + rerank": 1
+   }
+  },
+  {
+   "type": "meaning",
+   "query": "bank rejected my payment",
+   "relevant": "account-06",
+   "ranks": {
+    "BM25": 1,
+    "Vector": 1,
+    "Hybrid (RRF)": 1,
+    "Hybrid (weighted)": 1,
+    "Hybrid (RRF) + rerank": 1
+   }
+  },
+  {
+   "type": "meaning",
+   "query": "cheaper price for university pupils",
+   "relevant": "account-12",
+   "ranks": {
+    "BM25": 1,
+    "Vector": 1,
+    "Hybrid (RRF)": 1,
+    "Hybrid (weighted)": 1,
+    "Hybrid (RRF) + rerank": 1
+   }
+  },
+  {
+   "type": "mixed",
+   "query": "PX-300 sheet is stuck inside",
+   "relevant": "printer-01",
+   "ranks": {
+    "BM25": 2,
+    "Vector": 1,
+    "Hybrid (RRF)": 1,
+    "Hybrid (weighted)": 1,
+    "Hybrid (RRF) + rerank": 1
+   }
+  },
+  {
+   "type": "mixed",
+   "query": "PX-450 print on both sides of the page",
+   "relevant": "printer-06",
+   "ranks": {
+    "BM25": 1,
+    "Vector": 4,
+    "Hybrid (RRF)": 1,
+    "Hybrid (weighted)": 1,
+    "Hybrid (RRF) + rerank": 2
+   }
+  },
+  {
+   "type": "mixed",
+   "query": "PX-450 network printing is slow",
+   "relevant": "printer-09",
+   "ranks": {
+    "BM25": 1,
+    "Vector": 1,
+    "Hybrid (RRF)": 1,
+    "Hybrid (weighted)": 1,
+    "Hybrid (RRF) + rerank": 1
+   }
+  },
+  {
+   "type": "mixed",
+   "query": "RT-120 vulnerability patch",
+   "relevant": "router-09",
+   "ranks": {
+    "BM25": 1,
+    "Vector": 1,
+    "Hybrid (RRF)": 1,
+    "Hybrid (weighted)": 1,
+    "Hybrid (RRF) + rerank": 1
+   }
+  },
+  {
+   "type": "mixed",
+   "query": "RT-120 how far apart can the boxes be",
+   "relevant": "router-04",
+   "ranks": {
+    "BM25": 2,
+    "Vector": 7,
+    "Hybrid (RRF)": 1,
+    "Hybrid (weighted)": 1,
+    "Hybrid (RRF) + rerank": 1
+   }
+  },
+  {
+   "type": "mixed",
+   "query": "RT-90 colour of the lamp is orange, is it broken",
+   "relevant": "router-12",
+   "ranks": {
+    "BM25": 1,
+    "Vector": 1,
+    "Hybrid (RRF)": 1,
+    "Hybrid (weighted)": 1,
+    "Hybrid (RRF) + rerank": 1
+   }
+  },
+  {
+   "type": "mixed",
+   "query": "RT-90 setting up for the first time",
+   "relevant": "router-01",
+   "ranks": {
+    "BM25": 1,
+    "Vector": null,
+    "Hybrid (RRF)": 3,
+    "Hybrid (weighted)": 1,
+    "Hybrid (RRF) + rerank": 3
+   }
+  },
+  {
+   "type": "mixed",
+   "query": "CM-20 cannot read SD storage",
+   "relevant": "camera-01",
+   "ranks": {
+    "BM25": 2,
+    "Vector": 1,
+    "Hybrid (RRF)": 1,
+    "Hybrid (weighted)": 1,
+    "Hybrid (RRF) + rerank": 3
+   }
+  },
+  {
+   "type": "mixed",
+   "query": "CM-35 film resolution and frame rate",
+   "relevant": "camera-04",
+   "ranks": {
+    "BM25": 1,
+    "Vector": 1,
+    "Hybrid (RRF)": 1,
+    "Hybrid (weighted)": 1,
+    "Hybrid (RRF) + rerank": 1
+   }
+  },
+  {
+   "type": "mixed",
+   "query": "CM-35 autofocus for wildlife",
+   "relevant": "camera-12",
+   "ranks": {
+    "BM25": 2,
+    "Vector": 1,
+    "Hybrid (RRF)": 2,
+    "Hybrid (weighted)": 1,
+    "Hybrid (RRF) + rerank": 1
+   }
+  },
+  {
+   "type": "mixed",
+   "query": "HP-30 how many hours does one charge last",
+   "relevant": "headphones-04",
+   "ranks": {
+    "BM25": 1,
+    "Vector": 1,
+    "Hybrid (RRF)": 1,
+    "Hybrid (weighted)": 1,
+    "Hybrid (RRF) + rerank": 1
+   }
+  },
+  {
+   "type": "mixed",
+   "query": "HP-30 silence the plane engine",
+   "relevant": "headphones-03",
+   "ranks": {
+    "BM25": 3,
+    "Vector": 1,
+    "Hybrid (RRF)": 2,
+    "Hybrid (weighted)": 2,
+    "Hybrid (RRF) + rerank": 1
+   }
+  },
+  {
+   "type": "mixed",
+   "query": "HP-10 can I wear them in the gym",
+   "relevant": "headphones-09",
+   "ranks": {
+    "BM25": 2,
+    "Vector": 1,
+    "Hybrid (RRF)": 2,
+    "Hybrid (weighted)": 1,
+    "Hybrid (RRF) + rerank": 1
+   }
+  },
+  {
+   "type": "mixed",
+   "query": "HP-10 connect with my smartphone",
+   "relevant": "headphones-01",
+   "ranks": {
+    "BM25": 1,
+    "Vector": 3,
+    "Hybrid (RRF)": 1,
+    "Hybrid (weighted)": 1,
+    "Hybrid (RRF) + rerank": 2
+   }
+  },
+  {
+   "type": "mixed",
+   "query": "AX-180 add more RAM",
+   "relevant": "laptop-07",
+   "ranks": {
+    "BM25": 1,
+    "Vector": 1,
+    "Hybrid (RRF)": 1,
+    "Hybrid (weighted)": 1,
+    "Hybrid (RRF) + rerank": 1
+   }
+  },
+  {
+   "type": "mixed",
+   "query": "AX-180 use external screens",
+   "relevant": "laptop-10",
+   "ranks": {
+    "BM25": 2,
+    "Vector": 1,
+    "Hybrid (RRF)": 1,
+    "Hybrid (weighted)": 2,
+    "Hybrid (RRF) + rerank": 1
+   }
+  },
+  {
+   "type": "mixed",
+   "query": "AX-160 display is blinking",
+   "relevant": "laptop-04",
+   "ranks": {
+    "BM25": 2,
+    "Vector": 1,
+    "Hybrid (RRF)": 1,
+    "Hybrid (weighted)": 1,
+    "Hybrid (RRF) + rerank": 1
+   }
+  },
+  {
+   "type": "mixed",
+   "query": "NV-500 power cable has no effect",
+   "relevant": "phone-01",
+   "ranks": {
+    "BM25": 1,
+    "Vector": 1,
+    "Hybrid (RRF)": 1,
+    "Hybrid (weighted)": 1,
+    "Hybrid (RRF) + rerank": 1
+   }
+  },
+  {
+   "type": "mixed",
+   "query": "NV-500 no space left for photos",
+   "relevant": "phone-07",
+   "ranks": {
+    "BM25": 1,
+    "Vector": 1,
+    "Hybrid (RRF)": 1,
+    "Hybrid (weighted)": 1,
+    "Hybrid (RRF) + rerank": 1
+   }
+  },
+  {
+   "type": "mixed",
+   "query": "NV-520 smashed screen price",
+   "relevant": "phone-10",
+   "ranks": {
+    "BM25": 6,
+    "Vector": 1,
+    "Hybrid (RRF)": 2,
+    "Hybrid (weighted)": 1,
+    "Hybrid (RRF) + rerank": 1
+   }
+  },
+  {
+   "type": "mixed",
+   "query": "NV-600 travelling to another country",
+   "relevant": "phone-08",
+   "ranks": {
+    "BM25": 3,
+    "Vector": 2,
+    "Hybrid (RRF)": 1,
+    "Hybrid (weighted)": 1,
+    "Hybrid (RRF) + rerank": 2
+   }
+  },
+  {
+   "type": "mixed",
+   "query": "NV-600 unsharp photos",
+   "relevant": "phone-04",
+   "ranks": {
+    "BM25": 2,
+    "Vector": 3,
+    "Hybrid (RRF)": 2,
+    "Hybrid (weighted)": 2,
+    "Hybrid (RRF) + rerank": 2
+   }
+  }
+ ]
+}

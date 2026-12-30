@@ -1,0 +1,162 @@
+{
+ "n": 100000,
+ "queries": 300,
+ "fetch": 100,
+ "ef": 100,
+ "rows": [
+  {
+   "share": 0.5,
+   "matching": 50098,
+   "pre": {
+    "recall": 1.0,
+    "returned": 10.0,
+    "scored": 50098.0,
+    "ms": 2.716
+   },
+   "post": {
+    "recall": 0.9643,
+    "returned": 10.0,
+    "scored": 1669.1,
+    "ms": 1.012
+   },
+   "during": {
+    "recall": 0.9877,
+    "returned": 10.0,
+    "scored": 2912.3,
+    "ms": 1.73
+   }
+  },
+  {
+   "share": 0.2,
+   "matching": 20127,
+   "pre": {
+    "recall": 1.0,
+    "returned": 10.0,
+    "scored": 20127.0,
+    "ms": 1.172
+   },
+   "post": {
+    "recall": 0.9347,
+    "returned": 10.0,
+    "scored": 1669.1,
+    "ms": 0.979
+   },
+   "during": {
+    "recall": 0.9923,
+    "returned": 10.0,
+    "scored": 6236.2,
+    "ms": 3.95
+   }
+  },
+  {
+   "share": 0.1,
+   "matching": 10176,
+   "pre": {
+    "recall": 1.0,
+    "returned": 10.0,
+    "scored": 10176.0,
+    "ms": 0.617
+   },
+   "post": {
+    "recall": 0.841,
+    "returned": 8.96,
+    "scored": 1669.1,
+    "ms": 0.968
+   },
+   "during": {
+    "recall": 0.9967,
+    "returned": 10.0,
+    "scored": 10719.7,
+    "ms": 7.325
+   }
+  },
+  {
+   "share": 0.05,
+   "matching": 4998,
+   "pre": {
+    "recall": 1.0,
+    "returned": 10.0,
+    "scored": 4998.0,
+    "ms": 0.31
+   },
+   "post": {
+    "recall": 0.4927,
+    "returned": 4.97,
+    "scored": 1669.1,
+    "ms": 0.97
+   },
+   "during": {
+    "recall": 0.999,
+    "returned": 10.0,
+    "scored": 18672.5,
+    "ms": 14.417
+   }
+  },
+  {
+   "share": 0.02,
+   "matching": 1947,
+   "pre": {
+    "recall": 1.0,
+    "returned": 10.0,
+    "scored": 1947.0,
+    "ms": 0.086
+   },
+   "post": {
+    "recall": 0.1973,
+    "returned": 1.97,
+    "scored": 1669.1,
+    "ms": 0.937
+   },
+   "during": {
+    "recall": 0.9993,
+    "returned": 10.0,
+    "scored": 37245.0,
+    "ms": 34.911
+   }
+  },
+  {
+   "share": 0.01,
+   "matching": 987,
+   "pre": {
+    "recall": 1.0,
+    "returned": 10.0,
+    "scored": 987.0,
+    "ms": 0.036
+   },
+   "post": {
+    "recall": 0.1007,
+    "returned": 1.01,
+    "scored": 1669.1,
+    "ms": 0.964
+   },
+   "during": {
+    "recall": 1.0,
+    "returned": 10.0,
+    "scored": 57081.5,
+    "ms": 66.329
+   }
+  },
+  {
+   "share": 0.001,
+   "matching": 90,
+   "pre": {
+    "recall": 1.0,
+    "returned": 10.0,
+    "scored": 90.0,
+    "ms": 0.011
+   },
+   "post": {
+    "recall": 0.0047,
+    "returned": 0.05,
+    "scored": 1669.1,
+    "ms": 0.969
+   },
+   "during": {
+    "recall": 1.0,
+    "returned": 10.0,
+    "scored": 100079.9,
+    "ms": 484.284
+   }
+  }
+ ]
+}

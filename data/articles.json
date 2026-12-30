@@ -1,0 +1,674 @@
+[
+ {
+  "id": "laptop-01",
+  "category": "laptop",
+  "year": 2023,
+  "title": "AX-140 will not turn on",
+  "text": "Hold the power key for fifteen seconds, then connect the charger and wait for the light. If the machine stays dark, the battery may be completely empty."
+ },
+ {
+  "id": "laptop-02",
+  "category": "laptop",
+  "year": 2024,
+  "title": "AX-160 battery replacement",
+  "text": "Remove the eight screws on the bottom cover and lift out the old battery. Use only part BT-77 as a replacement."
+ },
+ {
+  "id": "laptop-03",
+  "category": "laptop",
+  "year": 2022,
+  "title": "Error E-214 during startup",
+  "text": "E-214 means the solid state drive was not found. Open the case and push the drive firmly into its slot."
+ },
+ {
+  "id": "laptop-04",
+  "category": "laptop",
+  "year": 2024,
+  "title": "Screen flickers on AX-160",
+  "text": "Flickering usually comes from an outdated graphics driver. Install the latest driver and restart the machine."
+ },
+ {
+  "id": "laptop-05",
+  "category": "laptop",
+  "year": 2021,
+  "title": "Cleaning a sticky keyboard",
+  "text": "Switch the machine off, turn it upside down and blow compressed air between the keys. Wipe the surface with a damp cloth."
+ },
+ {
+  "id": "laptop-06",
+  "category": "laptop",
+  "year": 2023,
+  "title": "Fan is loud and the case gets hot",
+  "text": "Dust blocks the air vents. Clean them and avoid using the machine on a bed or a pillow."
+ },
+ {
+  "id": "laptop-07",
+  "category": "laptop",
+  "year": 2025,
+  "title": "AX-180 memory upgrade",
+  "text": "The AX-180 has two memory slots and accepts up to 64 gigabytes. Install modules in pairs for the best speed."
+ },
+ {
+  "id": "laptop-08",
+  "category": "laptop",
+  "year": 2022,
+  "title": "Touchpad stops responding",
+  "text": "Press the function key together with F7 to enable the touchpad again. Update its driver if the problem returns."
+ },
+ {
+  "id": "laptop-09",
+  "category": "laptop",
+  "year": 2024,
+  "title": "Error E-309 while updating",
+  "text": "E-309 appears when there is not enough free disk space for the update. Delete large files and try again."
+ },
+ {
+  "id": "laptop-10",
+  "category": "laptop",
+  "year": 2025,
+  "title": "Connecting two monitors to AX-180",
+  "text": "Plug the first display into the USB-C port and the second into HDMI. Choose the arrangement in the display settings."
+ },
+ {
+  "id": "laptop-11",
+  "category": "laptop",
+  "year": 2021,
+  "title": "Data recovery after a crash",
+  "text": "Files on a damaged drive can often be rescued. Stop using the machine and bring it to a repair centre."
+ },
+ {
+  "id": "laptop-12",
+  "category": "laptop",
+  "year": 2023,
+  "title": "Extending battery life",
+  "text": "Lower the brightness, close unused programs and turn on power saving mode. This can add two hours of use."
+ },
+ {
+  "id": "phone-01",
+  "category": "phone",
+  "year": 2023,
+  "title": "NV-500 does not charge",
+  "text": "Clean the charging port with a soft brush and try another cable. Replace the adapter if the phone still shows no charge."
+ },
+ {
+  "id": "phone-02",
+  "category": "phone",
+  "year": 2024,
+  "title": "NV-520 dropped in water",
+  "text": "Turn the phone off immediately and dry it with a towel. Leave it in a dry place for two days and do not use a hair dryer."
+ },
+ {
+  "id": "phone-03",
+  "category": "phone",
+  "year": 2022,
+  "title": "Forgot the screen lock code",
+  "text": "After ten wrong attempts the phone must be erased. Sign in with your account afterwards to restore your data."
+ },
+ {
+  "id": "phone-04",
+  "category": "phone",
+  "year": 2025,
+  "title": "NV-600 camera pictures are blurry",
+  "text": "Wipe the lens and turn off night mode in daylight. Remove any case that covers part of the camera."
+ },
+ {
+  "id": "phone-05",
+  "category": "phone",
+  "year": 2024,
+  "title": "Error P-77 when inserting a SIM card",
+  "text": "P-77 means the card cannot be read. Take the SIM out, clean the metal contacts and insert it again."
+ },
+ {
+  "id": "phone-06",
+  "category": "phone",
+  "year": 2021,
+  "title": "Moving contacts to a new phone",
+  "text": "Turn on contact sync on the old device and sign in with the same account on the new one. The address book appears within minutes."
+ },
+ {
+  "id": "phone-07",
+  "category": "phone",
+  "year": 2023,
+  "title": "NV-500 storage is full",
+  "text": "Move photos and videos to the cloud or to a memory card. Then clear the cache of large applications."
+ },
+ {
+  "id": "phone-08",
+  "category": "phone",
+  "year": 2025,
+  "title": "Using NV-600 abroad",
+  "text": "Enable data roaming before you travel and ask your operator about prices. You can also buy a local SIM card."
+ },
+ {
+  "id": "phone-09",
+  "category": "phone",
+  "year": 2022,
+  "title": "Callers cannot hear me",
+  "text": "Check that nothing covers the microphone hole at the bottom. Test with a headset to see whether the microphone is broken."
+ },
+ {
+  "id": "phone-10",
+  "category": "phone",
+  "year": 2024,
+  "title": "Cracked glass on NV-520",
+  "text": "Broken display glass can be replaced in one day at a service point. The repair costs 129 euros without insurance."
+ },
+ {
+  "id": "phone-11",
+  "category": "phone",
+  "year": 2023,
+  "title": "Turning off notifications at night",
+  "text": "Schedule quiet hours in the sound menu. Calls from favourite contacts can still ring."
+ },
+ {
+  "id": "phone-12",
+  "category": "phone",
+  "year": 2021,
+  "title": "Phone was stolen",
+  "text": "Lock the device from the website and report the theft to the police. Ask your operator to block the SIM card."
+ },
+ {
+  "id": "printer-01",
+  "category": "printer",
+  "year": 2023,
+  "title": "PX-300 paper jam",
+  "text": "Open the rear door and pull the crumpled sheet out slowly in the direction of travel. Close the door firmly."
+ },
+ {
+  "id": "printer-02",
+  "category": "printer",
+  "year": 2024,
+  "title": "PX-300 toner cartridge",
+  "text": "The PX-300 uses toner TN-45 in black. One cartridge prints about 2,600 pages."
+ },
+ {
+  "id": "printer-03",
+  "category": "printer",
+  "year": 2022,
+  "title": "Error E-52 on the printer display",
+  "text": "E-52 means the ink head is blocked. Run the cleaning program twice and print a test page."
+ },
+ {
+  "id": "printer-04",
+  "category": "printer",
+  "year": 2025,
+  "title": "Printing from a phone",
+  "text": "Connect the phone and the printer to the same wireless network. Choose print in the share menu of any app."
+ },
+ {
+  "id": "printer-05",
+  "category": "printer",
+  "year": 2021,
+  "title": "Pages come out with white stripes",
+  "text": "Stripes mean the ink is almost empty or has dried. Clean the print head or insert a new cartridge."
+ },
+ {
+  "id": "printer-06",
+  "category": "printer",
+  "year": 2023,
+  "title": "PX-450 double-sided printing",
+  "text": "Select two-sided in the print window. The PX-450 turns the sheet automatically, the PX-300 does not."
+ },
+ {
+  "id": "printer-07",
+  "category": "printer",
+  "year": 2024,
+  "title": "Scanning documents to email",
+  "text": "Place the page face down on the glass and choose scan to mail. Enter the address and press start."
+ },
+ {
+  "id": "printer-08",
+  "category": "printer",
+  "year": 2022,
+  "title": "Printer appears offline",
+  "text": "Restart the router and the printer, then remove the device from the list and add it again."
+ },
+ {
+  "id": "printer-09",
+  "category": "printer",
+  "year": 2025,
+  "title": "PX-450 firmware 3.2",
+  "text": "Firmware 3.2 fixes slow printing over the network. Install it from the settings page of the device."
+ },
+ {
+  "id": "printer-10",
+  "category": "printer",
+  "year": 2021,
+  "title": "Choosing the right paper",
+  "text": "Use heavy glossy sheets for photographs and ordinary office paper for letters. Set the paper type before printing."
+ },
+ {
+  "id": "printer-11",
+  "category": "printer",
+  "year": 2023,
+  "title": "Refilling the paper tray",
+  "text": "Pull out the tray, fan the sheets and insert no more than 250. Slide the guides against the stack."
+ },
+ {
+  "id": "printer-12",
+  "category": "printer",
+  "year": 2024,
+  "title": "Error E-61 cover open",
+  "text": "E-61 is shown when a door is not closed. Check the front door, the rear door and the toner cover."
+ },
+ {
+  "id": "router-01",
+  "category": "router",
+  "year": 2023,
+  "title": "RT-90 first installation",
+  "text": "Connect the RT-90 to the wall socket with the grey cable. Wait until the light turns green and open the setup page."
+ },
+ {
+  "id": "router-02",
+  "category": "router",
+  "year": 2024,
+  "title": "Slow internet in distant rooms",
+  "text": "Thick walls weaken the signal. Place the router in the middle of the home or add a repeater."
+ },
+ {
+  "id": "router-03",
+  "category": "router",
+  "year": 2022,
+  "title": "Changing the wireless password",
+  "text": "Open the setup page, choose wireless and type a new password of at least twelve characters. All devices must sign in again."
+ },
+ {
+  "id": "router-04",
+  "category": "router",
+  "year": 2025,
+  "title": "RT-120 mesh system",
+  "text": "Up to five RT-120 units work together as one network. Place each unit no more than ten metres from the next."
+ },
+ {
+  "id": "router-05",
+  "category": "router",
+  "year": 2021,
+  "title": "Resetting to factory settings",
+  "text": "Press the small button on the back with a needle for ten seconds. All personal settings are erased."
+ },
+ {
+  "id": "router-06",
+  "category": "router",
+  "year": 2023,
+  "title": "Error N-404 no connection",
+  "text": "N-404 means the provider's line is down. Check the cable and call your internet provider if the light stays red."
+ },
+ {
+  "id": "router-07",
+  "category": "router",
+  "year": 2024,
+  "title": "Parental controls",
+  "text": "Limit online time for children and block unsuitable websites. Create a profile for each child in the family menu."
+ },
+ {
+  "id": "router-08",
+  "category": "router",
+  "year": 2022,
+  "title": "Guest network",
+  "text": "Give visitors their own wireless name so that they cannot reach your computers. Switch it off when they leave."
+ },
+ {
+  "id": "router-09",
+  "category": "router",
+  "year": 2025,
+  "title": "RT-120 firmware 3.2",
+  "text": "Firmware 3.2 closes a security hole in the RT-120. Install the update as soon as possible."
+ },
+ {
+  "id": "router-10",
+  "category": "router",
+  "year": 2023,
+  "title": "Port forwarding for games",
+  "text": "Online games may need open ports for voice chat. Add a rule with the address of your console."
+ },
+ {
+  "id": "router-11",
+  "category": "router",
+  "year": 2021,
+  "title": "Router restarts by itself",
+  "text": "Sudden restarts are often caused by overheating or a weak power supply. Keep the device away from radiators."
+ },
+ {
+  "id": "router-12",
+  "category": "router",
+  "year": 2024,
+  "title": "RT-90 light is orange",
+  "text": "An orange light means the RT-90 is downloading an update. Do not unplug it for ten minutes."
+ },
+ {
+  "id": "camera-01",
+  "category": "camera",
+  "year": 2023,
+  "title": "CM-20 memory card not recognised",
+  "text": "Format the card in the camera, not on a computer. The CM-20 supports cards up to 256 gigabytes."
+ },
+ {
+  "id": "camera-02",
+  "category": "camera",
+  "year": 2024,
+  "title": "Pictures are too dark",
+  "text": "Increase the exposure or open the aperture. A higher sensitivity also helps in weak light but adds noise."
+ },
+ {
+  "id": "camera-03",
+  "category": "camera",
+  "year": 2022,
+  "title": "Error C-18 lens blocked",
+  "text": "C-18 appears when sand stops the lens from moving. Switch the camera off and clean the ring with a brush."
+ },
+ {
+  "id": "camera-04",
+  "category": "camera",
+  "year": 2025,
+  "title": "CM-35 video settings",
+  "text": "The CM-35 records in 4K at 60 frames per second. Use a fast card or recording will stop."
+ },
+ {
+  "id": "camera-05",
+  "category": "camera",
+  "year": 2021,
+  "title": "Photographing moving children",
+  "text": "Choose a short shutter speed and continuous focus. Take several shots in a row and keep the sharpest."
+ },
+ {
+  "id": "camera-06",
+  "category": "camera",
+  "year": 2023,
+  "title": "Cleaning the sensor",
+  "text": "Spots in every picture mean dust on the sensor. Use the cleaning function or visit a service point."
+ },
+ {
+  "id": "camera-07",
+  "category": "camera",
+  "year": 2024,
+  "title": "CM-20 battery BT-31",
+  "text": "The CM-20 uses battery BT-31, which lasts for about 400 pictures. Charge it fully before the first use."
+ },
+ {
+  "id": "camera-08",
+  "category": "camera",
+  "year": 2022,
+  "title": "Red eyes in portraits",
+  "text": "Turn on red eye reduction or move the flash away from the lens. The effect can also be removed on a computer."
+ },
+ {
+  "id": "camera-09",
+  "category": "camera",
+  "year": 2025,
+  "title": "Using a tripod",
+  "text": "A tripod prevents shaking during long exposures. Turn off image stabilisation when the camera stands still."
+ },
+ {
+  "id": "camera-10",
+  "category": "camera",
+  "year": 2021,
+  "title": "Copying pictures to a computer",
+  "text": "Connect the camera with the cable or put the card into a reader. Copy the folder named DCIM."
+ },
+ {
+  "id": "camera-11",
+  "category": "camera",
+  "year": 2023,
+  "title": "Shooting landscapes at sunset",
+  "text": "Arrive early, use a small aperture and expose for the sky. Warm colours look best with daylight white balance."
+ },
+ {
+  "id": "camera-12",
+  "category": "camera",
+  "year": 2024,
+  "title": "CM-35 firmware 2.1",
+  "text": "Firmware 2.1 improves the focus of the CM-35 on animals and birds. Charge the battery before installing."
+ },
+ {
+  "id": "headphones-01",
+  "category": "headphones",
+  "year": 2023,
+  "title": "HP-10 pairing",
+  "text": "Hold the button on the HP-10 until the light blinks blue. Choose the headphones in the bluetooth menu of your phone."
+ },
+ {
+  "id": "headphones-02",
+  "category": "headphones",
+  "year": 2024,
+  "title": "Only one side has sound",
+  "text": "Clean the metal contacts in the charging case and pair again. A broken cable can also silence one ear."
+ },
+ {
+  "id": "headphones-03",
+  "category": "headphones",
+  "year": 2022,
+  "title": "Noise cancelling on HP-30",
+  "text": "Press the left cup to switch noise cancelling on. It works best against engines and air conditioning."
+ },
+ {
+  "id": "headphones-04",
+  "category": "headphones",
+  "year": 2025,
+  "title": "HP-30 battery time",
+  "text": "The HP-30 plays for 30 hours with noise cancelling and 45 hours without it."
+ },
+ {
+  "id": "headphones-05",
+  "category": "headphones",
+  "year": 2021,
+  "title": "Ear pads are worn out",
+  "text": "Turn the old cushion to the left and pull it off. Press the new one on until it clicks."
+ },
+ {
+  "id": "headphones-06",
+  "category": "headphones",
+  "year": 2023,
+  "title": "Sound cuts out while walking",
+  "text": "Keep the phone on the same side as the main earpiece. Other wireless devices nearby can disturb the connection."
+ },
+ {
+  "id": "headphones-07",
+  "category": "headphones",
+  "year": 2024,
+  "title": "Error H-03 in the app",
+  "text": "H-03 means the headphones are too old for this app version. Install version 4 of the app instead."
+ },
+ {
+  "id": "headphones-08",
+  "category": "headphones",
+  "year": 2022,
+  "title": "Microphone too quiet in meetings",
+  "text": "Raise the input level in the sound settings of the computer. Speak towards the front of the headset."
+ },
+ {
+  "id": "headphones-09",
+  "category": "headphones",
+  "year": 2025,
+  "title": "Sport and sweat",
+  "text": "The HP-10 resists sweat but not swimming. Wipe the earpieces dry after training."
+ },
+ {
+  "id": "headphones-10",
+  "category": "headphones",
+  "year": 2021,
+  "title": "Safe volume for children",
+  "text": "Limit the loudness to 85 decibels in the app. Long listening at high volume harms hearing."
+ },
+ {
+  "id": "headphones-11",
+  "category": "headphones",
+  "year": 2023,
+  "title": "Lost charging case",
+  "text": "A new case for the HP-10 can be ordered as part CS-10. Pair the earpieces with it before use."
+ },
+ {
+  "id": "headphones-12",
+  "category": "headphones",
+  "year": 2024,
+  "title": "Connecting to a television",
+  "text": "Use the small transmitter TR-5 if the television has no bluetooth. Plug it into the headphone socket."
+ },
+ {
+  "id": "order-01",
+  "category": "order",
+  "year": 2023,
+  "title": "Where is my parcel",
+  "text": "Open the link in the shipping email to follow the delivery. Parcels normally arrive within three working days."
+ },
+ {
+  "id": "order-02",
+  "category": "order",
+  "year": 2024,
+  "title": "Changing the delivery address",
+  "text": "The address can be changed until the parcel leaves the warehouse. Contact us by chat for the fastest help."
+ },
+ {
+  "id": "order-03",
+  "category": "order",
+  "year": 2022,
+  "title": "Returning a product",
+  "text": "Send the item back within 30 days in its original box. Print the return label from your account."
+ },
+ {
+  "id": "order-04",
+  "category": "order",
+  "year": 2025,
+  "title": "When will I get my money back",
+  "text": "Refunds are paid within five days after the returned goods arrive. The amount goes to your original payment method."
+ },
+ {
+  "id": "order-05",
+  "category": "order",
+  "year": 2021,
+  "title": "Cancelling an order",
+  "text": "Choose cancel in the order list while the status is open. After dispatch you must return the goods instead."
+ },
+ {
+  "id": "order-06",
+  "category": "order",
+  "year": 2023,
+  "title": "Parcel arrived damaged",
+  "text": "Take pictures of the box and the product before unpacking further. Report the damage within two days."
+ },
+ {
+  "id": "order-07",
+  "category": "order",
+  "year": 2024,
+  "title": "Shipping to other countries",
+  "text": "We deliver to 28 European countries. Customs fees may apply outside the European Union."
+ },
+ {
+  "id": "order-08",
+  "category": "order",
+  "year": 2022,
+  "title": "Item missing from the box",
+  "text": "Large orders are sometimes sent in several parcels. Check the delivery note and tell us if something is still missing."
+ },
+ {
+  "id": "order-09",
+  "category": "order",
+  "year": 2025,
+  "title": "Express delivery",
+  "text": "Orders placed before noon arrive the next day for 9.90 euros. Express is not available on islands."
+ },
+ {
+  "id": "order-10",
+  "category": "order",
+  "year": 2021,
+  "title": "Collecting an order in a shop",
+  "text": "Choose a shop at checkout and wait for the message. Bring your identity card and the order number."
+ },
+ {
+  "id": "order-11",
+  "category": "order",
+  "year": 2023,
+  "title": "Voucher code not accepted",
+  "text": "A voucher works once and only above the minimum value. Check the end date printed below the code."
+ },
+ {
+  "id": "order-12",
+  "category": "order",
+  "year": 2024,
+  "title": "Buying as a gift",
+  "text": "Add gift wrapping and a personal card at checkout. The price is not printed on the delivery note."
+ },
+ {
+  "id": "account-01",
+  "category": "account",
+  "year": 2023,
+  "title": "Forgot my password",
+  "text": "Click the link below the sign in form and enter your email address. The message to set a new password arrives in minutes."
+ },
+ {
+  "id": "account-02",
+  "category": "account",
+  "year": 2024,
+  "title": "Two-step verification",
+  "text": "Protect your profile with a second code from your phone. Save the recovery codes in a safe place."
+ },
+ {
+  "id": "account-03",
+  "category": "account",
+  "year": 2022,
+  "title": "Deleting my profile",
+  "text": "Your personal data is erased 14 days after the request. Invoices must be kept for ten years by law."
+ },
+ {
+  "id": "account-04",
+  "category": "account",
+  "year": 2025,
+  "title": "Downloading an invoice",
+  "text": "Open the order and choose invoice. A company name and tax number can be added before payment."
+ },
+ {
+  "id": "account-05",
+  "category": "account",
+  "year": 2021,
+  "title": "Paying in instalments",
+  "text": "Split the price into six or twelve monthly payments at checkout. A credit check is required."
+ },
+ {
+  "id": "account-06",
+  "category": "account",
+  "year": 2023,
+  "title": "Credit card was declined",
+  "text": "Check the number, the end date and the limit of the card. Ask your bank whether online payments are blocked."
+ },
+ {
+  "id": "account-07",
+  "category": "account",
+  "year": 2024,
+  "title": "Warranty length",
+  "text": "All products are covered for 24 months. Batteries are covered for 12 months, and accidents are not included."
+ },
+ {
+  "id": "account-08",
+  "category": "account",
+  "year": 2022,
+  "title": "Extended insurance plan S-24",
+  "text": "Plan S-24 covers drops, liquid and theft for two more years. It must be bought within 60 days."
+ },
+ {
+  "id": "account-09",
+  "category": "account",
+  "year": 2025,
+  "title": "Suspicious email in our name",
+  "text": "We never ask for your password or card number by email. Do not click the link and forward the message to us."
+ },
+ {
+  "id": "account-10",
+  "category": "account",
+  "year": 2021,
+  "title": "Newsletter and advertising",
+  "text": "Click unsubscribe at the end of any newsletter. It can take three days until the last message arrives."
+ },
+ {
+  "id": "account-11",
+  "category": "account",
+  "year": 2023,
+  "title": "Changing my email address",
+  "text": "Sign in, open the profile and enter the new address. Confirm the change with the link we send you."
+ },
+ {
+  "id": "account-12",
+  "category": "account",
+  "year": 2024,
+  "title": "Student discount",
+  "text": "Students receive ten percent off laptops and headphones. Upload a valid university card in your profile."
+ }
+]

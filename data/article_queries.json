@@ -1,0 +1,292 @@
+[
+ {
+  "type": "code",
+  "query": "E-214",
+  "relevant": "laptop-03"
+ },
+ {
+  "type": "code",
+  "query": "E-309",
+  "relevant": "laptop-09"
+ },
+ {
+  "type": "code",
+  "query": "P-77",
+  "relevant": "phone-05"
+ },
+ {
+  "type": "code",
+  "query": "TN-45",
+  "relevant": "printer-02"
+ },
+ {
+  "type": "code",
+  "query": "E-52",
+  "relevant": "printer-03"
+ },
+ {
+  "type": "code",
+  "query": "E-61",
+  "relevant": "printer-12"
+ },
+ {
+  "type": "code",
+  "query": "N-404",
+  "relevant": "router-06"
+ },
+ {
+  "type": "code",
+  "query": "C-18",
+  "relevant": "camera-03"
+ },
+ {
+  "type": "code",
+  "query": "BT-31",
+  "relevant": "camera-07"
+ },
+ {
+  "type": "code",
+  "query": "H-03",
+  "relevant": "headphones-07"
+ },
+ {
+  "type": "code",
+  "query": "CS-10",
+  "relevant": "headphones-11"
+ },
+ {
+  "type": "code",
+  "query": "TR-5",
+  "relevant": "headphones-12"
+ },
+ {
+  "type": "code",
+  "query": "S-24",
+  "relevant": "account-08"
+ },
+ {
+  "type": "code",
+  "query": "BT-77",
+  "relevant": "laptop-02"
+ },
+ {
+  "type": "code",
+  "query": "DCIM folder",
+  "relevant": "camera-10"
+ },
+ {
+  "type": "meaning",
+  "query": "my notebook is dead and nothing happens when I press the button",
+  "relevant": "laptop-01"
+ },
+ {
+  "type": "meaning",
+  "query": "computer is noisy and overheating",
+  "relevant": "laptop-06"
+ },
+ {
+  "type": "meaning",
+  "query": "spilled something and my keys are gluey",
+  "relevant": "laptop-05"
+ },
+ {
+  "type": "meaning",
+  "query": "rescue lost documents from a broken disk",
+  "relevant": "laptop-11"
+ },
+ {
+  "type": "meaning",
+  "query": "my mobile fell into the sink",
+  "relevant": "phone-02"
+ },
+ {
+  "type": "meaning",
+  "query": "people on the line say I am silent",
+  "relevant": "phone-09"
+ },
+ {
+  "type": "meaning",
+  "query": "a thief took my mobile",
+  "relevant": "phone-12"
+ },
+ {
+  "type": "meaning",
+  "query": "do not disturb while sleeping",
+  "relevant": "phone-11"
+ },
+ {
+  "type": "meaning",
+  "query": "wifi is weak in the bedroom upstairs",
+  "relevant": "router-02"
+ },
+ {
+  "type": "meaning",
+  "query": "let friends use the internet safely",
+  "relevant": "router-08"
+ },
+ {
+  "type": "meaning",
+  "query": "stop kids from seeing adult content",
+  "relevant": "router-07"
+ },
+ {
+  "type": "meaning",
+  "query": "photos look black and underexposed",
+  "relevant": "camera-02"
+ },
+ {
+  "type": "meaning",
+  "query": "running kids are always out of focus",
+  "relevant": "camera-05"
+ },
+ {
+  "type": "meaning",
+  "query": "foam cushions are torn",
+  "relevant": "headphones-05"
+ },
+ {
+  "type": "meaning",
+  "query": "music keeps stopping when I go for a walk",
+  "relevant": "headphones-06"
+ },
+ {
+  "type": "meaning",
+  "query": "how long until the refund",
+  "relevant": "order-04"
+ },
+ {
+  "type": "meaning",
+  "query": "package has not come yet, track shipment",
+  "relevant": "order-01"
+ },
+ {
+  "type": "meaning",
+  "query": "goods were broken when they were delivered",
+  "relevant": "order-06"
+ },
+ {
+  "type": "meaning",
+  "query": "phishing message pretending to be the company",
+  "relevant": "account-09"
+ },
+ {
+  "type": "meaning",
+  "query": "bank rejected my payment",
+  "relevant": "account-06"
+ },
+ {
+  "type": "meaning",
+  "query": "cheaper price for university pupils",
+  "relevant": "account-12"
+ },
+ {
+  "type": "mixed",
+  "query": "PX-300 sheet is stuck inside",
+  "relevant": "printer-01"
+ },
+ {
+  "type": "mixed",
+  "query": "PX-450 print on both sides of the page",
+  "relevant": "printer-06"
+ },
+ {
+  "type": "mixed",
+  "query": "PX-450 network printing is slow",
+  "relevant": "printer-09"
+ },
+ {
+  "type": "mixed",
+  "query": "RT-120 vulnerability patch",
+  "relevant": "router-09"
+ },
+ {
+  "type": "mixed",
+  "query": "RT-120 how far apart can the boxes be",
+  "relevant": "router-04"
+ },
+ {
+  "type": "mixed",
+  "query": "RT-90 colour of the lamp is orange, is it broken",
+  "relevant": "router-12"
+ },
+ {
+  "type": "mixed",
+  "query": "RT-90 setting up for the first time",
+  "relevant": "router-01"
+ },
+ {
+  "type": "mixed",
+  "query": "CM-20 cannot read SD storage",
+  "relevant": "camera-01"
+ },
+ {
+  "type": "mixed",
+  "query": "CM-35 film resolution and frame rate",
+  "relevant": "camera-04"
+ },
+ {
+  "type": "mixed",
+  "query": "CM-35 autofocus for wildlife",
+  "relevant": "camera-12"
+ },
+ {
+  "type": "mixed",
+  "query": "HP-30 how many hours does one charge last",
+  "relevant": "headphones-04"
+ },
+ {
+  "type": "mixed",
+  "query": "HP-30 silence the plane engine",
+  "relevant": "headphones-03"
+ },
+ {
+  "type": "mixed",
+  "query": "HP-10 can I wear them in the gym",
+  "relevant": "headphones-09"
+ },
+ {
+  "type": "mixed",
+  "query": "HP-10 connect with my smartphone",
+  "relevant": "headphones-01"
+ },
+ {
+  "type": "mixed",
+  "query": "AX-180 add more RAM",
+  "relevant": "laptop-07"
+ },
+ {
+  "type": "mixed",
+  "query": "AX-180 use external screens",
+  "relevant": "laptop-10"
+ },
+ {
+  "type": "mixed",
+  "query": "AX-160 display is blinking",
+  "relevant": "laptop-04"
+ },
+ {
+  "type": "mixed",
+  "query": "NV-500 power cable has no effect",
+  "relevant": "phone-01"
+ },
+ {
+  "type": "mixed",
+  "query": "NV-500 no space left for photos",
+  "relevant": "phone-07"
+ },
+ {
+  "type": "mixed",
+  "query": "NV-520 smashed screen price",
+  "relevant": "phone-10"
+ },
+ {
+  "type": "mixed",
+  "query": "NV-600 travelling to another country",
+  "relevant": "phone-08"
+ },
+ {
+  "type": "mixed",
+  "query": "NV-600 unsharp photos",
+  "relevant": "phone-04"
+ }
+]
